@@ -88,3 +88,5 @@ LICENSE                 GPL-3.0-only license text
 The UI talks to PostgreSQL through parameterized queries. Passwords are stored as PBKDF2-HMAC-SHA256 hashes; plaintext passwords are not stored. Set `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, and `DB_PASSWORD` in `.env` to configure the connection.
 
 See [the architecture notes](ARCHITECTURE.md) for the classes, inheritance, encapsulation, polymorphism, and data structures used in the application. [The DPG alignment notes](DPG_ALIGNMENT.md) document the project's current evidence and remaining safeguards. The [user manual](USER_MANUAL.md) is formatted for printing. Use [Run and Presentation Guide](RUN_AND_PRESENTATION.md) for setup and live demonstration steps. ClassTrack is not certified or listed as a Digital Public Good.
+
+# Group Members
