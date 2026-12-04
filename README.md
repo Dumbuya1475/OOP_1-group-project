@@ -134,6 +134,7 @@ requirements-docs.txt         Optional PDF generation dependencies
 
 ## Architecture and data flow
 
+<<<<<<< HEAD
 The application separates the GUI, workflows, domain rules, and persistence:
 
 1. A page in `frontend/views/` collects input and displays results.
@@ -216,3 +217,8 @@ The generated PDF is written to `output/pdf/ClassTrack_User_Manual.pdf`.
 ## Licensing
 
 The repository includes `LICENSE`, `LICENCE.md`, and `COPYRIGHT.md`; consult these files for the project's licensing and attribution details. Third-party dependencies retain their own licenses.
+=======
+See [the architecture notes](ARCHITECTURE.md) for the classes, inheritance, encapsulation, polymorphism, and data structures used in the application. [The DPG alignment notes](DPG_ALIGNMENT.md) document the project's current evidence and remaining safeguards. The [user manual](USER_MANUAL.md) is formatted for printing. Use [Run and Presentation Guide](RUN_AND_PRESENTATION.md) for setup and live demonstration steps. ClassTrack is not certified or listed as a Digital Public Good.
+
+# Group Members
+>>>>>>> 0ebc1f05941d0a3bc8ec0e3b3f91187d6653a246
