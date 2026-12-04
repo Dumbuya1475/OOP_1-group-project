@@ -6,12 +6,18 @@ class StudentController:
     def __init__(self, database):
         self.database = database
 
-    def list_active(self, search=""):
+    def list_active(self, search="", class_id=None):
         term = f"%{search.strip()}%"
-        rows = self.database.fetch_all("""SELECT s.*,c.class_name,c.academic_year
+        query = """SELECT s.*,c.class_name,c.academic_year
             FROM students s JOIN school_classes c USING(class_id)
             WHERE s.is_active AND (s.full_name ILIKE %s OR s.admission_number ILIKE %s)
-            ORDER BY s.full_name""", (term, term))
+        """
+        params = [term, term]
+        if class_id is not None:
+            query += " AND s.class_id=%s"
+            params.append(class_id)
+        query += " ORDER BY s.full_name"
+        rows = self.database.fetch_all(query, tuple(params))
         return [Student(
             student_id=r["student_id"], admission_number=r["admission_number"],
             full_name=r["full_name"], class_id=r["class_id"], class_name=r["class_name"],

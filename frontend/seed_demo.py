@@ -15,7 +15,7 @@ def seed_demo():
     sql = (ROOT / "database" / "seed_demo.sql").read_text(encoding="utf-8-sig")
     with db.connection() as connection, connection.cursor() as cursor:
         cursor.execute(sql)
-    print("Demo data loaded (2 classes, 16 fictional students, and recent attendance).")
+    print("Demo data loaded (3 classes, 3 teachers, 20 fictional students, and 7 days of attendance).")
     print("No user accounts were created. Sign in with your administrator account.")
 
 

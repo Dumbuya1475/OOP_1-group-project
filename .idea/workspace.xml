@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="07cecbf7-70a3-410d-b17b-c306dc702d64" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/PROG211-Group-Project.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.vscode/settings.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/COPYRIGHT.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ClassTrack-OOP.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LICENCE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/icons/attendance.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/icons/classes.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/icons/overview.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/icons/reports.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/icons/students.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/icons/teachers.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/database/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/database/new_data.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/database/schema.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/database/seed_demo.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/documentation/ARCHITECTURE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/documentation/DPG_ALIGNMENT.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/documentation/RUN_AND_PRESENTATION.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/documentation/USER_MANUAL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/documentation/build_manual.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/views/charts.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/output/pdf/ClassTrack_User_Manual.pdf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements-docs.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/controllers/student_controller.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/controllers/student_controller.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/seed_demo.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/seed_demo.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/services/auth.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/services/auth.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/views/attendance.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/attendance.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/views/classes.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/classes.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/views/common.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/common.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/views/dashboard.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/dashboard.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/views/reports.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/reports.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/views/students.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/students.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/frontend/views/teachers.py" beforeDir="false" afterPath="$PROJECT_DIR$/frontend/views/teachers.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="3MjTKVY45lEf2r24j7E72Qpwd7Q" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="07cecbf7-70a3-410d-b17b-c306dc702d64" name="Changes" comment="" />
+      <created>1795862919211</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795862919211</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

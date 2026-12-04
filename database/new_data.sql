@@ -1,0 +1,3 @@
+-- This file previously contained an invalid positional INSERT.
+-- Use database/seed_demo.sql for the complete, repeatable demo dataset.
+-- That script resolves class_id from school_classes instead of inventing IDs.
