@@ -1,6 +1,6 @@
 # ClassTrack
 
-ClassTrack is a Python desktop application for managing school classes, student and teacher records, attendance registers, and attendance reports. It was created as a PROG211 OOP course project and is built with PyQt6 and PostgreSQL.
+ClassTrack is a Python desktop application for managing school classes, student and teacher records, attendance registers, and attendance reports. It was created as a PROG211 OOP course project and is built with PyQt6 and PostgreSQL..
 
 This README is intended as a high-level map of the project: it describes what the application does, how its layers fit together, where important behavior lives, and how to run it. For detailed instructions, see the linked project documentation below.
 
